@@ -395,7 +395,9 @@ int main(int argc, char **argv) {
         switch (event->code) {
         case BTN_TOOL_PEN:
           is_hover = event->value;
-
+          break;
+        case BTN_STYLUS:
+          pen_tool_rubber = event->value;
           break;
         case BTN_TOUCH:
           is_tap = event->value;
