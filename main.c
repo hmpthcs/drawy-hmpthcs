@@ -256,7 +256,7 @@ void read_menu() {
 }
 
 int main(int argc, char **argv) {
-  int f = open("/dev/input/event2", O_RDONLY);
+  int f = open("/dev/input/event3", O_RDONLY);
   if (f < 0) {
     perror("open(pen)");
     return 2;
