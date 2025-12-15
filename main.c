@@ -330,9 +330,11 @@ int main(int argc, char **argv) {
             close(cfd);
             was_hover = is_hover;
           }
-          int new_x = 1872 - ((last_x - xyz_abs[0].minimum) * 1872) /
+          // changed from 1872 - (.../...)
+          int new_x = ((last_x - xyz_abs[0].minimum) * 1872) /
                                  (xyz_abs[0].maximum - xyz_abs[0].minimum);
-          int new_y = 1404 - ((last_y - xyz_abs[1].minimum) * 1404) /
+          // `changed from 1404 - (.../...)
+          int new_y = ((last_y - xyz_abs[1].minimum) * 1404) /
                                  (xyz_abs[1].maximum - xyz_abs[1].minimum);
 
           if (new_x < 72) {
